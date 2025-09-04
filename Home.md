@@ -18,6 +18,13 @@ curl -X POST "http://localhost:8080/apigee-templater/proxies?name=SimpleProxy-v1
 	--data-binary "@SimpleProxy-v1.json" \
 	-o "SimpleProxy-v1.zip"
 
+# import feature to server
+cd ../features
+curl -X POST "http://localhost:8080/apigee-templater/features?name=auth-apikey-header" \
+	-H "Content-Type: application/json" \
+	-H "Accept: application/json" \
+	--data-binary "@auth-apikey-header.json"
+
 # add feature to proxy
 curl -X POST "http://localhost:8080/apigee-templater/proxies/SimpleProxy-v1/features/auth-apikey-header" \
 	-H "Accept: application/json"
