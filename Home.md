@@ -33,3 +33,9 @@ curl -X POST "http://localhost:8080/apigee-templater/templates/SimpleProxy-v1/fe
 curl -X DELETE "http://localhost:8080/apigee-templater/templates/SimpleProxy-v1/features/auth-apikey-header" \
 	-H "Accept: application/json"
 ```
+
+## Sample CLI commands
+```sh
+# convert an apigee proxy ZIP into a template in YAML format
+npx apigee-templater -f SimpleProxy-v1.zip -n SimpleProxy-v1 -o yaml
+```
