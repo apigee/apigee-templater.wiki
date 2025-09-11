@@ -5,37 +5,40 @@ Welcome to the Apigee Templater wiki!
 # go to the test data directory in the cloned repository
 cd test/templates
 
-# import and convert an Apigee proxy ZIP to JSON
+# import an Apigee proxy ZIP to JSON template, template is saved on the server and returned
 curl -X POST "http://localhost:8080/apigee-templater/templates?name=SimpleProxy-v1" \
 	-H "Content-Type: application/octet-stream" \
 	-H "Accept: application/json" \
 	--data-binary "@SimpleProxy-v1.zip"
 
-# import and convert a JSON proxy to Apigee ZIP
-curl -X POST "http://localhost:8080/apigee-templater/templates?name=SimpleProxy-v1" \
+# get a template as Apigee proxy ZIP, save to file SimpleProxy-v1.zip
+curl "http://localhost:8080/apigee-templater/templates/SimpleProxy-v1" \
 	-H "Accept: application/octet-stream" \
-	-H "Content-Type: application/json" \
-	--data-binary "@SimpleProxy-v1.json" \
 	-o "SimpleProxy-v1.zip"
 
-# import feature to server
+# import a local feature JSON file to the server
 cd ../features
 curl -X POST "http://localhost:8080/apigee-templater/features?name=auth-apikey-header" \
 	-H "Content-Type: application/json" \
 	-H "Accept: application/json" \
 	--data-binary "@auth-apikey-header.json"
 
-# add feature to template
+# import 
+
+# add feature to template, updated template is saved and returned
 curl -X POST "http://localhost:8080/apigee-templater/templates/SimpleProxy-v1/features/auth-apikey-header" \
 	-H "Accept: application/json"
 
-# remove feature from proxy
+# remove feature from template, updated template is saved and returned
 curl -X DELETE "http://localhost:8080/apigee-templater/templates/SimpleProxy-v1/features/auth-apikey-header" \
 	-H "Accept: application/json"
 ```
 
 ## Sample CLI commands
 ```sh
+# go to the test data directory in the cloned repository
+cd test/templates
+
 # convert an apigee proxy ZIP into a template in YAML format
 npx apigee-templater -f SimpleProxy-v1.zip -n SimpleProxy-v1 -o yaml
 ```
