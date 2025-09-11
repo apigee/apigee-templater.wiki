@@ -5,6 +5,10 @@ Welcome to the Apigee Templater wiki!
 # go to the test data directory in the cloned repository
 cd test/templates
 
+# create an empty template
+curl -X POST "http://localhost:8080/apigee-templater/templates?name=AI-Proxy-v1" \
+  -H "Accept: application/json"
+
 # import an Apigee proxy ZIP to JSON template, template is saved on the server and returned
 curl -X POST "http://localhost:8080/apigee-templater/templates?name=SimpleProxy-v1" \
 	-H "Content-Type: application/octet-stream" \
