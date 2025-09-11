@@ -23,7 +23,9 @@ curl -X POST "http://localhost:8080/apigee-templater/features?name=auth-apikey-h
 	-H "Accept: application/json" \
 	--data-binary "@auth-apikey-header.json"
 
-# import 
+# import apigee proxy Gemini as feature
+curl -X POST "http://localhost:8080/apigee-templater/features?org=apigee-prod13&proxy=Gemini" \
+    -H `Authorization: Bearer $(gcloud auth print-access-token)`
 
 # add feature to template, updated template is saved and returned
 curl -X POST "http://localhost:8080/apigee-templater/templates/SimpleProxy-v1/features/auth-apikey-header" \
