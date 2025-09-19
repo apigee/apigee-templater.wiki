@@ -46,5 +46,5 @@ curl -X DELETE "http://localhost:8080/templates/SimpleProxy-v1/features/auth-api
 cd test/templates
 
 # convert an apigee proxy ZIP into a template in YAML format
-npx apigee-templater -f SimpleProxy-v1.zip -n SimpleProxy-v1 -o yaml
+npx geet -i SimpleProxy-v1.zip -o SimplyProxy-v1.yaml -f template
 ```
