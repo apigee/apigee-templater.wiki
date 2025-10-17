@@ -1,3 +1,4 @@
+## Sample CLI calls
 Here are examples for using the `apigee-templater` CLI commands to create features and templates, as well as convert existing Apigee proxies and shared flows into features and templates.
 
 ```sh
