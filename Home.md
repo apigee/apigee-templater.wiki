@@ -49,5 +49,5 @@ npm i apigee-templater -g
 cd test/templates
 
 # convert an apigee proxy ZIP into a template in YAML format
-geet -i SimpleProxy-v1.zip -o SimplyProxy-v1.yaml -f template
+abt -i SimpleProxy-v1.zip -o SimplyProxy-v1.yaml -f template
 ```
