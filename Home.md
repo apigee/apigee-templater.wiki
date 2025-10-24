@@ -1,6 +1,8 @@
 Welcome to the Apigee Business Templater Wiki!
 
 ## Base principles
-- When exporting an Apigee proxy to a **feature**, this special logic is applied:
+- When exporting an Apigee proxy to a **Feature**, this logic is applied:
+  - **Feature Proxies** are Apigee proxies that just contain one feature, so a certain endpoint and target, or policies, or a combination. **Feature Proxies** can then be converted to **Features** that can be applied to **Templates** and used to generate new **Composite Proxies** with many features applied.
+  - **Feature Proxies** should have unique names for policies and resources, so as to avoid conflicts when merging them into composite proxies. If there are any naming conflicts, they are output as warnings.
   - Policies in flows in an endpoint or target named **default** are applied to all endpoints and targets when the feature is used. Default endpoint and target flows are a way to say that policies should be added to all endpoints and targets in templates.
   - Policies in flows that **are not named default** are copied 1:1 into the feature, and then copied 1:1 to templates when applied. Non-default policy flows are specific and model a specific endpoint or target handling, and are not general.
