@@ -9,7 +9,7 @@ Welcome to the Apigee Business Templater Wiki!
   - **Property Sets** within **Feature Proxies** that are exported are written into the **Parameters** of the new Feature, making it easy to parameterize the properties when generating proxies.
 
 ## Standard names
-The naming convention is used **topic.name** for variables, and **dc_topic_name** for the same data in data collectors.
+The naming convention is used **topic.name** in **camelCase** for variables, and **dc_topic_name** in **snake_case** for the same data in data collectors.
 - **LLM Model** - If an LLM model is used, the id or name should be stored here.
   - Variable: **llm.model**
   - Data Collector: **dc_llm_model**
