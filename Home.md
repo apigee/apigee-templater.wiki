@@ -8,10 +8,11 @@ Welcome to the Apigee Business Templater Wiki!
   - Policies in flows that **are not named default** are copied 1:1 into the feature, and then copied 1:1 to templates when applied. Non-default policy flows are specific and model a specific endpoint or target handling, and are not general.
   - **Property Sets** within **Feature Proxies** that are exported are written into the **Parameters** of the new Feature, making it easy to parameterize the properties when generating proxies.
 
-## Variable naming standards
+## Variable names
 It has been found that having some common Apigee variable names between features & templates can be useful.
+- **model.id** - If an AI model is used, the id should be stored here.
+- **llm.promptInput** - If a user prompt is extracted from a request, it should be stored with this variable name.
 - **llm.promptTokenCount** - The prompt token count from the LLM request.
 - **llm.responseTokenCount** - The response token count from the LLM response.
 - **llm.totalTokenCount** - The total token count from the LLM request and response.
-- **llm.promptInput** - If a user prompt is extracted from a request, it should be stored with this variable name.
 - **llm.promptRejectReason** - If a user prompt is rejected for any reason, it should be written here.
