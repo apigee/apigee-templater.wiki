@@ -9,9 +9,9 @@ Welcome to the Apigee Business Templater Wiki!
   - **Property Sets** within **Feature Proxies** that are exported are written into the **Parameters** of the new Feature, making it easy to parameterize the properties when generating proxies.
 
 ## Standard names
-It has been found that having some common Apigee variable and data collector names and naming conventions can be useful.
-- **LLM Model**
-  - Variable: **llm.model** - If an LLM model is used, the id or name should be stored here.
+The naming convention is used **topic.name** for variables, and **dc_topic_name** for the same data in data collectors.
+- **LLM Model** - If an LLM model is used, the id or name should be stored here.
+  - Variable: **llm.model**
   - Data Collector: **dc_llm_model**
 - **llm.promptInput** - If a user prompt is extracted from a request, it should be stored with this variable name.
 - **llm.promptTokenCount** - The prompt token count from the LLM request.
