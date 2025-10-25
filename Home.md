@@ -10,5 +10,8 @@ Welcome to the Apigee Business Templater Wiki!
 
 ## Variable naming standards
 It has been found that having some common Apigee variable names between features & templates can be useful.
-- **PROMPT_INPUT** - if a user prompt is extracted from a request, it should be stored with this variable name.
-- **PROMPT_REJECT_REASON** - if a user prompt is rejected for any reason, it should be written here.
+- **llm.promptTokenCount** - The prompt token count from the LLM request.
+- **llm.responseTokenCount** - The response token count from the LLM response.
+- **llm.totalTokenCount** - The total token count from the LLM request and response.
+- **llm.promptInput** - If a user prompt is extracted from a request, it should be stored with this variable name.
+- **llm.promptRejectReason** - If a user prompt is rejected for any reason, it should be written here.
