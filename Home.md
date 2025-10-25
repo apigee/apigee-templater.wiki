@@ -6,7 +6,7 @@ Welcome to the Apigee Business Templater Wiki!
   - **Feature Proxies** should have unique names for policies and resources, so as to avoid conflicts when merging them into composite proxies. If there are any naming conflicts, they are output as warnings.
   - Policies in flows in an endpoint or target named **default** are applied to all endpoints and targets when the feature is used. Default endpoint and target flows are a way to say that policies should be added to all endpoints and targets in templates.
   - Policies in flows that **are not named default** are copied 1:1 into the feature, and then copied 1:1 to templates when applied. Non-default policy flows are specific and model a specific endpoint or target handling, and are not general.
-  - **Property Sets** within **Feature Proxies** that are exported are written into the **Parameters** of the new Template, making it easy to parameterize the properties when generating proxies.
+  - **Property Sets** within **Feature Proxies** that are exported are written into the **Parameters** of the new Feature, making it easy to parameterize the properties when generating proxies.
 
 ## Variable naming standards
 It has been found that having some common Apigee variable names between features & templates can be useful.
