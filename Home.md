@@ -14,7 +14,7 @@ The naming convention is used **topic.dataName** in **camelCase** for variables,
 - 
 
 ### LLM variables
-- **LLM Model Name** - The name or id of an LLM model that is used, for example `gemini-2.5-flash` or `mistral-large-2411`. 
+- **Model Name** - The name or id of an LLM model that is used, for example `gemini-2.5-flash` or `mistral-large-2411`. 
   - Apigee variable: **llm.model**
   - Data collector: **dc_llm_model**
 - **Prompt Input** - The last user prompt that is sent in the request to an LLM model.
