@@ -10,9 +10,9 @@ Welcome to the Apigee Business Templater Wiki!
 
 ## Naming standards
 The naming convention is used **topic.dataName** in **camelCase** for variables, and **dc_topic_data_name** in **snake_case** for the same data in data collectors.
-- **llm.model** - If an LLM model is used, the id or name of the model should be stored in this variable, and the corresponding data collector dc_llm_model used.
-- **llm.promptInput** - If a user prompt is extracted from a request, it should be stored with this variable name.
-- **llm.promptTokenCount** - The prompt token count from the LLM request.
-- **llm.responseTokenCount** - The response token count from the LLM response.
-- **llm.totalTokenCount** - The total token count from the LLM request and response.
+- **llm.model** - If an LLM model is used, the id or name of the model should be stored in this variable, and the corresponding data collector **dc_llm_model** used.
+- **llm.promptInput** - If a user prompt is extracted from a request, it should be stored with this variable name, as well as the data collector **dc_llm_prompt_input**.
+- **llm.promptTokenCount** - The prompt token count from the LLM request, with data collector **dc_llm_prompt_token_count**.
+- **llm.responseTokenCount** - The response token count from the LLM response, with data collector **dc_llm_response_token_count**.
+- **llm.totalTokenCount** - The total token count from the LLM request and response, with data collector **dc_llm_total_token_count**.
 - **llm.promptRejectReason** - If a user prompt is rejected for any reason, it should be written here.
