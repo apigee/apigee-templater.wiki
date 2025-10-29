@@ -9,7 +9,7 @@ Welcome to the Apigee Business Templater Wiki!
   - **Property Sets** within **Feature Proxies** that are exported are written into the **Parameters** of the new Feature, making it easy to parameterize the properties when generating proxies.
 
 ## Names
-The naming convention is used **topic.dataName** in **camelCase** for variables, and **dc_topic_data_name** in **snake_case** for the same data in data collectors.
+The naming convention **topic.dataName** in **camelCase** is used for variables, and **dc_topic_data_name** in **snake_case** for the same data in data collectors.
 ### Quotas
 - **Limit** - The limit to be enforced in the quota.
   - Apigee variable: **quota.limit**
