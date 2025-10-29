@@ -13,12 +13,22 @@ The naming convention is used **topic.dataName** in **camelCase** for variables,
 ### Quotas
 - 
 
-### LLM data
+### LLM variables
 - **LLM Model Name** - The name or id of an LLM model that is used, for example `gemini-2.5-flash` or `mistral-large-2411`. 
   - Apigee variable: **llm.model**
   - Data collector: **dc_llm_model**
-- **llm.promptInput** - If a user prompt is extracted from a request, it should be stored with this variable name, as well as the data collector **dc_llm_prompt_input**.
-- **llm.promptTokenCount** - The prompt token count from the LLM request, with data collector **dc_llm_prompt_token_count**.
-- **llm.responseTokenCount** - The response token count from the LLM response, with data collector **dc_llm_response_token_count**.
-- **llm.totalTokenCount** - The total token count from the LLM request and response, with data collector **dc_llm_total_token_count**.
-- **llm.promptRejectReason** - If a user prompt is rejected for any reason, it should be written here.
+- **Prompt Input** - The last user prompt that is sent in the request to an LLM model.
+  - Apigee variable: **llm.promptInput**
+  - Data collector: **dc_llm_prompt_input**
+- **Prompt Token Count** - The total number of tokens in the prompt input.
+  - Apigee variable: **llm.promptTokenCount**
+  - Data collector: **dc_llm_prompt_token_count**
+- **Response Token Count** - The total number of tokens in the LLM response.
+  - Apigee variable: **llm.responseTokenCount**
+  - Data collector: **dc_llm_response_token_count**
+- **Total Token Count** - The total number of tokens in the LLM request and response.
+  - Apigee variable: **llm.totalTokenCount**
+  - Data collector: **dc_llm_total_token_count**
+- **Prompt Reject Reason** - In case an LLM prompt is rejected, the reason can be stored here.
+  - Apigee variable: **llm.promptRejectReason**
+  - Data collector: **dc_llm_prompt_reject_reason**
