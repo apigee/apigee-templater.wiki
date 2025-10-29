@@ -11,7 +11,14 @@ Welcome to the Apigee Business Templater Wiki!
 ## Names
 The naming convention is used **topic.dataName** in **camelCase** for variables, and **dc_topic_data_name** in **snake_case** for the same data in data collectors.
 ### Quotas
-- 
+- **Limit** - The limit to be enforced in the quota.
+  - Apigee variable: **quota.limit**
+- **Interval** - The interval of the limit to be enforced in the quota.
+  - Apigee variable: **quota.interval**
+- **Time Unit** - The time unit of the interval to be enforced in the quota.
+  - Apigee variable: **quota.timeunit**
+- **Weight** - The weight of the limit to be enforced in the quota.
+  - Apigee variable: **quota.weight**
 
 ### LLM variables
 - **Model Name** - The name or id of an LLM model that is used, for example `gemini-2.5-flash` or `mistral-large-2411`. 
