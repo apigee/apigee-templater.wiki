@@ -1,6 +1,6 @@
 Welcome to the Apigee Business Templater Wiki!
 
-## Base principles
+## Basic principles
 - When exporting an Apigee proxy to a **Feature**, this logic is applied:
   - **Feature Proxies** are Apigee proxies that just contain one feature, so a certain endpoint and target, or policies, or a combination. **Feature Proxies** can then be converted to **Features** that can be applied to **Templates** and used to generate new **Composite Proxies** with many features applied.
   - **Feature Proxies** should have unique names for policies and resources, so as to avoid conflicts when merging them into composite proxies. If there are any naming conflicts, they are output as warnings.
