@@ -5,7 +5,7 @@ Features have a `description` field that contains documentation on how to use th
 
 ```yaml
 description: |
-  At the top of the documentation should be an overall description of the feature and what it does.
+  At the top of the description should be an overview of the feature and what it does.
 
   ## Prerequisites
   - Prerequisites to use the feature should be mentioned here.
