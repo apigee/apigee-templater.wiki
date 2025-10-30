@@ -1,5 +1,24 @@
 Features model a contained functionality, which can then be applied through templates to create new proxies. The advantage of features is that they do one or a small set of things, and therefor can be easily tested and validated, as well documented with their exact parameters and inputs/outputs.
 
+## Documentation
+Features have a `description` field that contains documentation on how to use the Feature. Here is the standard format for feature documentation:
+
+```yaml
+## Prerequisites
+- Prerequisites to use the feature should be mentioned here.
+- For example, Google Cloud services that need to be enabled before using this feature.
+- Or service account roles needed for the SA deployment identity.
+
+## Inputs
+- Any input data that is used by this feature. It can be input payload properties.
+- Or Apigee variables that can or must be set.
+
+## Outputs
+- Any output data that is created by this feature. For example Apigee variables.
+- Or headers that or set, or payloads that are changed.
+- Any results of the feature that should be known are documented here.
+```
+
 ## Priority
 Features can have an optional `priority` tag, which determines the order that all features are merged into a proxy. The default is **100**, with some features such as AUTH policies setting using a priortiy **1** to make sure that they are done first, and others such as quota updates or logging using a **150** to signify that it will be applied last.
 
