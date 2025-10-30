@@ -11,31 +11,34 @@ Welcome to the Apigee Business Templater Wiki!
 ## Names
 The naming convention **topic.dataName** in **camelCase** is used for variables, and **dc_topic_data_name** in **snake_case** for the same data in data collectors.
 ### Quotas
-- **Limit** - The limit to be enforced in the quota.
+- **quota.limi** - The limit to be enforced in the quota.
   - Apigee variable: **quota.limit**
-- **Interval** - The interval of the limit to be enforced in the quota.
+- **quota.interval** - The interval of the limit to be enforced in the quota.
   - Apigee variable: **quota.interval**
-- **Time Unit** - The time unit of the interval to be enforced in the quota.
+- **quota.timeunit** - The time unit of the interval to be enforced in the quota.
   - Apigee variable: **quota.timeunit**
-- **Weight** - The weight of the limit to be enforced in the quota.
+- **quota.weight** - The weight of the limit to be enforced in the quota.
   - Apigee variable: **quota.weight**
 
 ### LLM variables
-- **Model Name** - The name or id of an LLM model that is used, for example `gemini-2.5-flash` or `mistral-large-2411`. 
+- **llm.model** - The name or id of an LLM model that is used, for example `gemini-2.5-flash` or `mistral-large-2411`. 
   - Apigee variable: **llm.model**
   - Data collector: **dc_llm_model**
-- **Prompt Input** - The last user prompt that is sent in the request to an LLM model.
+- **llm.promptInput** - The last user prompt that is sent in the request to an LLM model.
   - Apigee variable: **llm.promptInput**
   - Data collector: **dc_llm_prompt_input**
-- **Prompt Token Count** - The total number of tokens in the prompt input.
+- **llm.promptTokenCount** - The total number of tokens in the prompt input.
   - Apigee variable: **llm.promptTokenCount**
   - Data collector: **dc_llm_prompt_token_count**
-- **Response Token Count** - The total number of tokens in the LLM response.
+- **llm.promptEstimatedTokenCount** - The estimated number of tokens in the prompt input.
+  - Apigee variable: **llm.promptEstimatedTokenCount**
+  - Data collector: **dc_llm_prompt_estimated_token_count**
+- **llm.responseTokenCount** - The total number of tokens in the LLM response.
   - Apigee variable: **llm.responseTokenCount**
   - Data collector: **dc_llm_response_token_count**
-- **Total Token Count** - The total number of tokens in the LLM request and response.
+- **llm.totalTokenCount** - The total number of tokens in the LLM request and response.
   - Apigee variable: **llm.totalTokenCount**
   - Data collector: **dc_llm_total_token_count**
-- **Prompt Reject Reason** - In case an LLM prompt is rejected, the reason can be stored here.
+- **llm.promptRejectReason** - In case an LLM prompt is rejected, the reason can be stored here.
   - Apigee variable: **llm.promptRejectReason**
   - Data collector: **dc_llm_prompt_reject_reason**
