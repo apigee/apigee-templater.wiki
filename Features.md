@@ -4,19 +4,22 @@ Features model a contained functionality, which can then be applied through temp
 Features have a `description` field that contains documentation on how to use the Feature. Here is the standard format for feature documentation:
 
 ```yaml
-## Prerequisites
-- Prerequisites to use the feature should be mentioned here.
-- For example, Google Cloud services that need to be enabled before using this feature.
-- Or service account roles needed for the SA deployment identity.
+description: |
+  At the top of the documentation should be an overall description of the feature and what it does.
 
-## Inputs
-- Any input data that is used by this feature. It can be input payload properties.
-- Or Apigee variables that can or must be set.
+  ## Prerequisites
+  - Prerequisites to use the feature should be mentioned here.
+  - For example, Google Cloud services that need to be enabled before using this feature.
+  - Or service account roles needed for the SA deployment identity.
 
-## Outputs
-- Any output data that is created by this feature. For example Apigee variables.
-- Or headers that or set, or payloads that are changed.
-- Any results of the feature that should be known are documented here.
+  ## Inputs
+  - Any input data that is used by this feature. It can be input payload properties.
+  - Or Apigee variables that can or must be set.
+
+  ## Outputs
+  - Any output data that is created by this feature. For example Apigee variables.
+  - Or headers that or set, or payloads that are changed.
+  - Any results of the feature that should be known are documented here.
 ```
 
 ## Priority
