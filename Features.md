@@ -1,7 +1,7 @@
 Features model a contained functionality, which can then be applied through templates to create new proxies. The advantage of features is that they do one or a small set of things, and therefor can be easily tested and validated, as well documented with their exact parameters and inputs/outputs.
 
 ## Priority
-Features can have an optional `priority` tag, which determines the order that all features are merged into a proxy. The default is **100**, with some features such as AUTH policies setting using a priortiy **1** to make sure that they are done first, and others such as quota updates or logging using a **150** to signify that it will be merged last.
+Features can have an optional `priority` tag, which determines the order that all features are merged into a proxy. The default is **100**, with some features such as AUTH policies setting using a priortiy **1** to make sure that they are done first, and others such as quota updates or logging using a **150** to signify that it will be applied last.
 
 ## Parameters
 The **parameters** structure in a feature definition can be filled with input parameters that are replaced during template generation. This is a way of making features flexible to be used in a different ways when applied to templates.
