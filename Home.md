@@ -11,7 +11,7 @@ Welcome to the Apigee Business Templater Wiki!
 ## Names
 The naming convention **topic.dataName** in **camelCase** is used for variables, and **dc_topic_data_name** in **snake_case** for the same data in data collectors.
 ### Quotas
-- **quota.limi** - The limit to be enforced in the quota.
+- **quota.limit** - The limit to be enforced in the quota.
   - Apigee variable: **quota.limit**
 - **quota.interval** - The interval of the limit to be enforced in the quota.
   - Apigee variable: **quota.interval**
