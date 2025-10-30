@@ -43,7 +43,7 @@ parameters:
     examples:
       - europe-west1
       - us-east1
-    default: { system.region.name }
+    default: europe-west1
   - name: VERTEX_MODEL_ID
     description: The LLM model id to use
     examples:
