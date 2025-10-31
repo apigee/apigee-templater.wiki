@@ -53,4 +53,6 @@ parameters:
       - gemini-2.5-flash
       - gemini-2.5-pro
     default: gemini-2.5-flash
+### Propertysets
+When property sets are imported from Apigee, they are automatically converted into parameters in the feature definition, and replaced when both importing and exporting feature defintiions to Apigee.
 ```
