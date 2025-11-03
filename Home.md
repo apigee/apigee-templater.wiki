@@ -9,7 +9,7 @@ Welcome to the Apigee Feature Templater Wiki!
 - Policies in flows that **are not named default** are copied 1:1 into the feature, and then copied 1:1 to templates when applied. Non-default policy flows are specific and model a specific endpoint or target handling, and are not general.
 - **Property Sets** within **Feature Proxies** that are exported are written into the **Parameters** of the new Feature, making it easy to parameterize the properties when generating proxies.
 
-## Names
+## Standard names
 The naming convention **topic.dataName** in **camelCase** is used for variables, and **dc_topic_data_name** in **snake_case** for the same data in data collectors.
 ### Quotas
 - **quota.limit** - The limit to be enforced in the quota.
