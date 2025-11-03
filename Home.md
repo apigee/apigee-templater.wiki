@@ -1,4 +1,4 @@
-<img style="margin: auto;" width="329" height="326" alt="image" src="https://github.com/user-attachments/assets/1226eb3c-c34f-4dbf-b318-be32cc99a2bb" />
+<p align="center"><img width="329" height="326" alt="image" src="https://github.com/user-attachments/assets/1226eb3c-c34f-4dbf-b318-be32cc99a2bb" /></p>
 
 Welcome to the Apigee Business Templater Wiki!
 
