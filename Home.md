@@ -1,6 +1,6 @@
 <p align="center"><img width="329" height="326" alt="image" src="https://github.com/user-attachments/assets/1226eb3c-c34f-4dbf-b318-be32cc99a2bb" /></p>
 
-Welcome to the Apigee Business Templater Wiki!
+Welcome to the Apigee Feature Templater Wiki!
 
 ## Basic principles
 - **Feature Proxies** are Apigee proxies that just contain one feature, so a certain endpoint and target, or policies, or a combination. 
