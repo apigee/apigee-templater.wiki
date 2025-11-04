@@ -1,4 +1,4 @@
-<p align="center"><img width="344" height="344" alt="Gemini_Generated_Image_62tjhy62tjhy62tj" src="https://github.com/user-attachments/assets/e977197c-f5c5-4593-bcc6-b60194280b74" /><b>Apigee Feature Templater v3</b></p>
+<p align="center"><img width="344" height="344" alt="Gemini_Generated_Image_62tjhy62tjhy62tj" src="https://github.com/user-attachments/assets/e977197c-f5c5-4593-bcc6-b60194280b74" /></p>
 
 # Apigee Feature Templater Wiki
 
